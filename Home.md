@@ -17,7 +17,7 @@
 **４）ログイン ※管理用ユーザーと実行ユーザーを兼ねるという想定です**  
 **５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する**  
 **６）DataLibraryにテストデータを登録する**  
-  ① Admin＞Manage Data libraries＞右上の"Create new data library"を
+  ① Admin＞Manage Data libraries＞右上の"Create new data library"を押す 
   ② 必要な項目を埋めて "Create" を押す
   ③ 右上にある Add datasetsを押す
   ④ 一番上にある Upload option: から Upload directory of files を選択  
