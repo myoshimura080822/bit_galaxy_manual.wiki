@@ -45,11 +45,36 @@
 ④ 実行
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest04.png)
-----------------
-**[TEST01期待値] ヒストリーのすべてのJobが成功（背景が緑色）であること**
+
+**[TEST01期待値]**
+* ヒストリーのすべてのJobが成功（背景が緑色）であること
 
 ###[TEST02] 実体ファイルパス取得ツールを実行する
+① 左ペインのカテゴリ「BiT Tools」から以下を選択する  
+* Sailfish WF:SailfishGetDatasetDatPath    
+* eXpress WF:eXpressGetDatasetDatPath   
+
+② Copy and Paste your API_KEY... のテキストボックスに、事前準備で作成したAPI_KEYをペーストする  
+③ 実行
+
+**[TEST02期待値]**
+* ヒストリーの該当するJobが成功（背景が緑色）であること
+* テスト実行後のJobの、目玉マーク「データを表示」をクリックすると、4サンプルのファイル絶対パスが記述されたテーブルが中央ペインに表示されること
+* "History Name" カラムが、テストを実行しているヒストリーの名前と一致していること
 
 ###[TEST03] WFその2を実行する
+* Sailfish WF:SailfishOutput_Merge_edgeR_AddSymbol (imported from API)  
+* eXpress WF:eXpressOutput_Merge_edgeR_AddSymbol (imported from API)  
+
+① TEST02で実行したJobの結果ファイルを選択する
+② 「AddHeaderForEdgeR」のツールタイトルをクリックし、以下を入力  
+*「input groupID」に、カンマ区切りで任意のグループ名を2つ指定する
+* 「replication count」に「2」を入力する
+
+③ 実行
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest05.png)
+
+**[TEST03期待値]**
+* ヒストリーの該当するJobが成功（背景が緑色）であること
+* テスト実行後のJobの、目玉マーク「データを表示」をクリックすると、4サンプルのファイル絶対パスが記述されたテーブルが中央ペインに表示されること
