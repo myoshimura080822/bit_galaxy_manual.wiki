@@ -21,15 +21,15 @@
 
 ６）DataLibraryにテストデータを登録する
 
-    ① Upload directory of files を選択
+  ① Upload directory of files を選択
 
-    ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。
+  ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。
 
-    ③ シンボリックリンクをはったDirを指定
+  ③ シンボリックリンクをはったDirを指定
 
-    ④ 重要！必ず**Link to withput copying...**を選択する
+  ④ 重要！必ず**Link to withput copying...**を選択する
     
-    ⑤ 実行
+  ⑤ 実行
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
 
