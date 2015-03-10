@@ -19,10 +19,22 @@
 
 ６）DataLibraryにテストデータを登録する
 
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
+
 ７）テストデータをヒストリーにインポートする
 
-８）WFその1を実行する
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest02.png)
 
-９）実体ファイルのパス取得ツールを実行する
+８）published WFをインポートする
 
-１０）WFその2を実行する
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
+
+９）WFその1を実行する
+
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest04.png)
+
+１０）実体ファイルのパス取得ツールを実行する
+
+１１）WFその2を実行する
+
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest05.png)
