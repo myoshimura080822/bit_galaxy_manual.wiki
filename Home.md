@@ -1,8 +1,8 @@
 ## BiT RNA-seq WFのテスト実行手順
 
-１）テストデータをGalaxy環境にコピー
+### １）テストデータをGalaxy環境にコピー
 
-２）import_dataにディレクトリのシンボリックリンクを作成
+### ２）import_dataにディレクトリのシンボリックリンクを作成
 
 * Tips
     * DataLibraryはシンボリックリンクの場合、ディレクトリごとの指定しかできない。
@@ -13,13 +13,13 @@
         * DataLibraryはAutoでDataTypeを判別してくれる機能があるが、fastqは一律「fastq」になってしまう。
         * インポートの際に"fastqsanger"を指定すると配下のファイルすべてを同一のDataTypeとみなして登録してくれる。
 
-３）Galaxyにadminユーザーを登録する（省略）
+### ３）Galaxyにadminユーザーを登録する（省略）
 
-４）ログイン ※管理用ユーザーと実行ユーザーを兼ねるという想定です
+### ４）ログイン ※管理用ユーザーと実行ユーザーを兼ねるという想定です
 
-５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する
+### ５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する
 
-６）DataLibraryにテストデータを登録する
+### ６）DataLibraryにテストデータを登録する
 
   ① Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
@@ -29,11 +29,11 @@
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
 
-７）テストデータをヒストリーにインポートする
+### ７）テストデータをヒストリーにインポートする
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest02.png)
 
-８）published WFをインポートする
+### ８）published WFをインポートする
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
 
