@@ -2,8 +2,7 @@
 
 ### １）テストデータをGalaxy環境にコピー
 
-### ２）import_dataにディレクトリのシンボリックリンクを作成
-
+### ２）import_dataにディレクトリのシンボリックリンクを作成  
 * Tips
     * DataLibraryはシンボリックリンクの場合、ディレクトリごとの指定しかできない。
     * アダプター配列やリファレンス配列(.fasta)をfastqと一緒のディレクトリに置かない方がよい。
@@ -19,8 +18,7 @@
 
 ### ５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する
 
-### ６）DataLibraryにテストデータを登録する
-
+### ６）DataLibraryにテストデータを登録する  
   ① Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
   ③ シンボリックリンクをはったDirを指定  
@@ -33,8 +31,8 @@
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest02.png)
 
-### ８）published WFをインポートする
-
+### ８）published WFをインポートする  
+上部メニュー＞Shared Data＞Published Workflows
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
 
 ９）WFその1を実行する
