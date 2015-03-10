@@ -23,7 +23,7 @@
   ④ 一番上にある Upload option: から Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
   ③ Server Directory の選択を開き、シンボリックリンクをはったDirを指定  
-  ④ 重要！必ず**Link to withput copying...**を選択する  
+  ④ 重要！Copy data into Galaxy?の項目は、必ず**Link to without copying...**を選択する(デフォルトはCopy files into Galaxyが選ばれている)  
   ⑤ 実行  
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
