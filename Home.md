@@ -17,10 +17,10 @@
 **４）ログイン ※管理用ユーザーと実行ユーザーを兼ねるという想定です**  
 **５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する**  
 **６）DataLibraryにテストデータを登録する**  
-  ① Admin＞Manage Data libraries＞右上の"Create new data library"を押す  
-  ② 必要な項目を埋めて "Create" を押す  
-  ③ 右上にある Add datasetsを押す  
-  ④ 一番上にある Upload option: から Upload directory of files を選択  
+  ①-1 Admin＞Manage Data libraries＞右上の"Create new data library"を押す  
+  ①-2 必要な項目を埋めて "Create" を押す  
+  ①-3 右上にある Add datasetsを押す  
+  ①-4 一番上にある Upload option: から Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
   ③ Server Directory の選択を開き、シンボリックリンクをはったDirを指定  
   ④ 重要！Copy data into Galaxy?の項目は、必ず**Link to without copying...**を選択する(デフォルトはCopy files into Galaxyが選ばれている)  
