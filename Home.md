@@ -22,7 +22,7 @@
   ③ 右上にある Add datasetsを押す  
   ④ 一番上にある Upload option: から Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
-  ③ シンボリックリンクをはったDirを指定  
+  ③ Server Directory の選択を開き、シンボリックリンクをはったDirを指定  
   ④ 重要！必ず**Link to withput copying...**を選択する  
   ⑤ 実行  
 
