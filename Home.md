@@ -35,7 +35,7 @@
 上部メニュー＞Shared Data＞Published Workflows 画面から、１つずつセレクトボックスで"import"を実行
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
 
-９）[TEST01] WFその1を実行する
+###[TEST01] WFその1を実行する
 * Sailfish WF:FastqMcf_QC_Sailfish (imported from API)  
 * eXpress WF:FastqMcf_QC_Bowtie2_eXpress (imported from API)  
 ① "Quartz.fa"を選択  
@@ -45,7 +45,7 @@
 ④ 実行
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest04.png)
 
-**[期待値] ヒストリーのすべてのJobが成功（背景が緑色）であること**
+###[期待値] ヒストリーのすべてのJobが成功（背景が緑色）であること
 
 １０）実体ファイルのパス取得ツールを実行する
 
