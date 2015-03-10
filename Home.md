@@ -32,11 +32,17 @@
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest02.png)
 
 ### ８）published WFをインポートする  
-上部メニュー＞Shared Data＞Published Workflows
+上部メニュー＞Shared Data＞Published Workflows 画面から、１つずつセレクトボックスで"import"を実行
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
 
-９）WFその1を実行する
-
+９）[TEST01] WFその1を実行する
+* Sailfish WF:FastqMcf_QC_Sailfish (imported from API)  
+* eXpress WF:FastqMcf_QC_Bowtie2_eXpress (imported from API)  
+① "Quartz.fa"を選択  
+② "*_div100_1.fasta"をマルチ選択  
+③ "*_div100_2.fasta"をマルチ選択
+！：必要に応じてindexを選択（テスト時はデフォルトのままで良い）  
+④ 実行
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest04.png)
 
 １０）実体ファイルのパス取得ツールを実行する
