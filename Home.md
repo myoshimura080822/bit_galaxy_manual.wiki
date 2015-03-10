@@ -22,11 +22,16 @@
   ③ シンボリックリンクをはったDirを指定  
   ④ 重要！必ず**Link to withput copying...**を選択する  
   ⑤ 実行  
+
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
+
 **７）テストデータをヒストリーにインポートする**  
+
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest02.png)
+
 **８）published WFをインポートする**  
 上部メニュー＞Shared Data＞Published Workflows 画面から、１つずつセレクトボックスで"import"を実行
+
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest03.png)
 
 ###[TEST01] WFその1を実行する
@@ -39,10 +44,10 @@
 ④ 実行
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest04.png)
 
-###[期待値] ヒストリーのすべてのJobが成功（背景が緑色）であること
+###[TEST01期待値] ヒストリーのすべてのJobが成功（背景が緑色）であること
 
-１０）実体ファイルのパス取得ツールを実行する
+###[TEST02] 実体ファイルパス取得ツールを実行する
 
-１１）WFその2を実行する
+###[TEST03] WFその2を実行する
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest05.png)
