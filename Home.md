@@ -6,10 +6,12 @@
 
 * Tips
     * DataLibraryはシンボリックリンクの場合、ディレクトリごとの指定しかできない。
-    * 前提として各ファイルはDataTypeを登録する必要がある
+    * アダプター配列やリファレンス配列(.fasta)をfastqと一緒のディレクトリに置かない方がよい。
+    * 理由
+        * 前提として各ファイルはDataTypeを登録する必要がある
         * fastqは「fastqsanger」を指定しないとツール側が読み込んでくれないので、GUIで選択できなくなる。
-        * DataLibraryはAutoでDataTypeを判別してくれる機能がある。しかしfastqはAutoだと「fastq」になってしまう。
-    * 数が多い場合、上記の理由からアダプター配列やリファレンス配列(.fasta)をfastqと一緒のディレクトリに置かない方がよい。
+        * DataLibraryはAutoでDataTypeを判別してくれる機能があるが、fastqは一律「fastq」になってしまう。
+        * インポートの際に"fastqsanger"を指定すると配下のファイルすべてを同一のDataTypeとみなして登録してくれる。
 
 ３）Galaxyにadminユーザーを登録する（省略）
 
@@ -18,6 +20,12 @@
 ５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する
 
 ６）DataLibraryにテストデータを登録する
+
+① Upload directory of files を選択
+② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。
+③ シンボリックリンクをはったDirを指定
+④ 重要！必ず**Link to withput copying...**を選択する
+⑤ 実行
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
 
