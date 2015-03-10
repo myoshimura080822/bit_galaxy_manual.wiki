@@ -76,5 +76,9 @@
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest05.png)
 
 **[TEST03期待値]**
-* ヒストリーの該当するJobが成功（背景が緑色）であること
-* テスト実行後のJobの、目玉マーク「データを表示」をクリックすると、4サンプルのファイル絶対パスが記述されたテーブルが中央ペインに表示されること
+* ヒストリーのJobがすべて成功（背景が緑色）であること
+* テスト実行後の「JoinRefseqMouseGeneSymbol」Jobの、目玉マーク「データを表示」をクリックすると、画像のようにDEGの結果が中央ペインに表示されること
+* 図の①に示したSYMBOLに、gene symbolとのアノテーション結果が正常にマージされていること
+* 図の②に示した「JoinRefseqMouseGeneSymbol」Job結果メニューから、中央ペインの結果がtablur形式でローカルにDLできること
+
+![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest06.png)
