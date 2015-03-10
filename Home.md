@@ -70,7 +70,7 @@
 * Sailfish WF:SailfishOutput_Merge_edgeR_AddSymbol (imported from API)  
 * eXpress WF:eXpressOutput_Merge_edgeR_AddSymbol (imported from API)  
 
-① TEST02で実行したJobの結果ファイルを選択する
+① TEST02で実行したJobの結果ファイルを選択する  
 ② 「AddHeaderForEdgeR」のツールタイトルをクリックし、以下を入力  
 *「input groupID」に、カンマ区切りで任意のグループ名を2つ指定する
 * 「replication count」に「2」を入力する
