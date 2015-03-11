@@ -29,7 +29,7 @@
 **６）DataLibraryにテストデータを登録する**  
   準備-1 Admin(ページ上部)＞Manage Data libraries(左ペイン)＞画面右上の"Create new data library"を押す  
   準備-2 必要な項目を埋めて "Create" を押す  
-  準備-3 右上にある Add datasetsを押す  
+  準備-3 画面遷移後の右上にある Add datasetsを押す  
   ここから先は、この部分のしたに、画面例があるので、それと対応づいている    
   ① 一番上にある Upload option: から Upload directory of files を選択  
   ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
