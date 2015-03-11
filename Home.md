@@ -21,7 +21,9 @@
         * インポートの際に"fastqsanger"を指定すると配下のファイルすべてを同一のDataTypeとみなして登録してくれる。  
 
 **３）Galaxyにadminユーザーを登録する（省略）**  
-例、/usr/local/galaxy/galaxy-dist/universe_wsgi.ini の中の admin_usersを編集する。その後galaxyを再起動  
+* 例
+    * /usr/local/galaxy/galaxy-dist/universe_wsgi.ini の中の admin_usersを編集する。その後galaxyを再起動  
+
 **４）ログイン ※管理用ユーザーと実行ユーザーを兼ねるという想定です**  
 **５）上部メニュー＞User＞API Keys を選択し、API_KEYを作成する**  
 **６）DataLibraryにテストデータを登録する**  
