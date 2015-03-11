@@ -32,12 +32,14 @@
   準備-3 画面遷移後の右上にある Add datasetsを押す  
   ここから先は、この部分のしたに、画面例があるので、それと対応づいている    
   ① 一番上にある Upload option: から Upload directory of files を選択  
-  ② 必要に応じてFile Foremat(DataType)を設定。配下のファイルすべてに適用されるので注意。  
+  ② 必要に応じてFile Foremat(DataType)を設定。**配下のファイルすべてに適用されるので注意**。  
   ③ Server Directory の選択を開き、シンボリックリンクをはったDirを指定  
   ④ 重要！Copy data into Galaxy?の項目は、必ず**Link to without copying...**を選択する(デフォルトはCopy files into Galaxyが選ばれている)  
   ⑤ Upload to library ボタンを押して、実行  
 
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
+
+ディレクトリの中に複数の形式のデータがある場合には、ファイルごとにメニューがだせるので、正しい形式、たとえばfasta形式はfasta形式にする。  
 
 **７）テストデータをヒストリーにインポートする**  
 
