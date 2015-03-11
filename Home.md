@@ -3,7 +3,7 @@
 ### 事前準備
 
 **１）テストデータをGalaxy環境にコピー**  
-例、 /usr/local/galaxy に、galaxy_test_data というディレクトリを作り、そこにテストデータをコピーする　　
+例、 /usr/local/galaxy に、galaxy_test_data というディレクトリを作り、そこにテストデータをコピーする  
 **２）import_dataに１でコピーしたデータがあるディレクトリのシンボリックリンクを作成**  
 例、 /usr/local/galaxy/import_data というディレクトリの中に１でコピーしたデータへのシンボリックリンク　　
 ln -s /usr/local/galaxy/galaxy_test_data /usr/local/galaxy/import_data/　　
