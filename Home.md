@@ -72,7 +72,7 @@
 
 ① TEST02で実行したJobの結果ファイルを選択する  
 ② 「AddHeaderForEdgeR」のツールタイトルをクリックし、以下を入力  
-*「input groupID」に、カンマ区切りで任意のグループ名を2つ指定する
+* 「input groupID」に、カンマ区切りで任意のグループ名を2つ指定する
 * 「replication count」に「2」を入力する
 
 ③ 実行
