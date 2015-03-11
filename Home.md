@@ -40,6 +40,7 @@
 ![画像の説明](https://github.com/myoshimura080822/bit_galaxy_manual/wiki/images/galaxy_howtotest01.png)
 
 ディレクトリの中に複数の形式のデータがある場合には、ファイルごとにメニューがだせるので、正しい形式、たとえばfasta形式はfasta形式にする。  
+また、fastqcsangerとfastqsangerなど、似たような名前も多いので注意する。（特に長い名前のものに注意したほうがよい）
 
 **７）テストデータをヒストリーにインポートする**  
 
