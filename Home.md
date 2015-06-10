@@ -71,8 +71,11 @@
 * GetDatasetDatPath    
 
 ② Copy and Paste your API_KEY... のテキストボックスに、事前準備で作成したAPI_KEYをペーストする  
+
 ③ ヒストリー名を入力する
+
 ④ sailfishかexpressを選択する
+
 ⑤ 実行
 
 **[TEST02期待値]**
