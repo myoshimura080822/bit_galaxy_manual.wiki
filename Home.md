@@ -68,11 +68,12 @@
 
 ###[TEST02] 実体ファイルパス取得ツールを実行する
 ① 左ペインのカテゴリ「BiT Tools」から以下を選択する  
-* Sailfish WF:SailfishGetDatasetDatPath    
-* eXpress WF:eXpressGetDatasetDatPath   
+* GetDatasetDatPath    
 
 ② Copy and Paste your API_KEY... のテキストボックスに、事前準備で作成したAPI_KEYをペーストする  
-③ 実行
+③ ヒストリー名を入力する
+④ sailfishかexpressを選択する
+⑤ 実行
 
 **[TEST02期待値]**
 * ヒストリーの該当するJobが成功（背景が緑色）であること
