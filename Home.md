@@ -6,7 +6,8 @@ _このページは、もともと内部向けに編集を始めたもののた�
 
 **１）テストデータをGalaxy環境にコピー**  
 * 例
-    *  /usr/local/galaxy に、galaxy_test_data というディレクトリを作り、そこにテストデータをコピーする  
+    * [ここ](http://q-brain.riken.jp/vm/)から ***Galaxy workflow test data***をダウンロードします。
+    *  /usr/local/galaxy 以下に展開します。展開するとgalaxy_test_data というディレクトリを作られ、そこにテストデータがはいっています。  
 
 **２）import_dataに１でコピーしたデータがあるディレクトリのシンボリックリンクを作成**  
 * 例
